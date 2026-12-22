@@ -1,0 +1,10 @@
+dimension,rule,failed_rows,passed
+completeness,order_id never null,0,True
+completeness,customer_state never null,0,True
+accuracy,review score between 1 and 5,0,True
+accuracy,price above 0,0,True
+accuracy,delivered after purchase,0,True
+consistency,every item has an order,0,True
+consistency,every item has a product,0,True
+uniqueness,one row per order,0,True
+uniqueness,one row per order item,0,True

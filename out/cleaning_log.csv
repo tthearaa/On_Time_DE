@@ -1,0 +1,14 @@
+step,rows_in,rows_out,changed,reason
+orders: one row per order,99441,99441,0,duplicate order_id
+items: price must be above 0,112650,112650,0,price<=0
+reviews: keep latest per order,99224,98673,551,more than one review for the order
+geolocation: inside Brazil,1000163,1000121,42,coordinates outside Brazil
+geolocation: one row per zip,1000121,19010,981111,averaged coordinates per zip prefix
+"products: missing category to ""unknown""",32951,32951,0,610 filled
+products: missing weight to category median,32951,32951,0,2 filled
+zip prefixes: pad to 5 digits,99441,99441,0,"customers without a geolocation match: 278 before, 279 after"
+analysis set: delivered orders only,99441,96478,2963,"not delivered (shipped, canceled, ...)"
+analysis set: has a delivery date,96478,96470,8,status delivered but date missing
+analysis set: has items,96470,96470,0,no item rows
+outliers: delivery_days,96470,96470,0,"kept; IQR flags 4896, |z|>3 flags 1571"
+outliers: freight_value,96470,96470,0,"kept; IQR flags 9694, |z|>3 flags 1540"

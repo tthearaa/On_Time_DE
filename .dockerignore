@@ -1,0 +1,8 @@
+# keep the image build small: data folders are mounted at run time, not copied in
+raw/
+landing/
+staging/
+rejects/
+out/
+.git/
+__pycache__/

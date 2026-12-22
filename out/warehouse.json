@@ -1,0 +1,78 @@
+{
+ "timing": {
+  "one_month_by_state": {
+   "before": 32.37,
+   "after": 18.02
+  },
+  "one_seller_history": {
+   "before": 5.11,
+   "after": 0.26
+  },
+  "late_rate_rollup": {
+   "before": 111.3,
+   "after": 115.4
+  }
+ },
+ "fact_rows": 112650,
+ "fact_orders": 98666,
+ "partitions": 28,
+ "dims": {
+  "dim_customer": 99441,
+  "dim_seller": 3095,
+  "dim_product": 32951,
+  "dim_date": 852,
+  "dim_payment_type": 6
+ },
+ "routes": [
+  {
+   "route": "SP to AL",
+   "orders": 256,
+   "late": 0.23828125
+  },
+  {
+   "route": "SP to MA",
+   "orders": 493,
+   "late": 0.19066937119675456
+  },
+  {
+   "route": "SP to PI",
+   "orders": 329,
+   "late": 0.1641337386018237
+  },
+  {
+   "route": "SP to SE",
+   "orders": 208,
+   "late": 0.16346153846153846
+  },
+  {
+   "route": "SP to RJ",
+   "orders": 8189,
+   "late": 0.14067651727927707
+  },
+  {
+   "route": "SP to CE",
+   "orders": 970,
+   "late": 0.13711340206185568
+  },
+  {
+   "route": "SP to BA",
+   "orders": 2313,
+   "late": 0.12840466926070038
+  },
+  {
+   "route": "SP to MS",
+   "orders": 478,
+   "late": 0.12343096234309624
+  },
+  {
+   "route": "SP to ES",
+   "orders": 1467,
+   "late": 0.12269938650306748
+  },
+  {
+   "route": "SP to PA",
+   "orders": 683,
+   "late": 0.12005856515373353
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "scale": 1,
+  "engine": "pandas",
+  "cores": 1,
+  "seconds": 0.16,
+  "groups": 556,
+  "items": 110189.0
+ },
+ {
+  "scale": 1,
+  "engine": "spark",
+  "cores": 1,
+  "seconds": 3.43,
+  "groups": 556,
+  "items": 110189.0
+ },
+ {
+  "scale": 1,
+  "engine": "spark",
+  "cores": 2,
+  "seconds": 3.19,
+  "groups": 556,
+  "items": 110189.0
+ },
+ {
+  "scale": 10,
+  "engine": "pandas",
+  "cores": 1,
+  "seconds": 1.39,
+  "groups": 556,
+  "items": 1101890.0
+ },
+ {
+  "scale": 10,
+  "engine": "spark",
+  "cores": 1,
+  "seconds": 10.44,
+  "groups": 556,
+  "items": 1101890.0
+ },
+ {
+  "scale": 10,
+  "engine": "spark",
+  "cores": 2,
+  "seconds": 8.92,
+  "groups": 556,
+  "items": 1101890.0
+ },
+ {
+  "scale": 50,
+  "engine": "pandas",
+  "cores": 1,
+  "seconds": 7.89,
+  "groups": 556,
+  "items": 5509450.0
+ },
+ {
+  "scale": 50,
+  "engine": "spark",
+  "cores": 1,
+  "seconds": 39.09,
+  "groups": 556,
+  "items": 5509450.0
+ },
+ {
+  "scale": 50,
+  "engine": "spark",
+  "cores": 2,
+  "seconds": 25.63,
+  "groups": 556,
+  "items": 5509450.0
+ }
+]
